@@ -1,5 +1,5 @@
 league,player_id,player,shots,goals,headers,hdr_goals,hdr_xg,sp_shots,sp_goals,sp_xg,corner_goals,fk_goals
-ekstraklasa,69541,Kamil Grosicki,9,2,0,0,0.0,1,0,0.023,0,0
+ekstraklasa,69541,Kamil Grosicki,10,2,0,0,0.0,1,0,0.023,0,0
 ekstraklasa,140248,Dani Pacheco,4,0,0,0,0.0,1,0,0.031,0,0
 ekstraklasa,159342,Mateusz Klich,14,0,1,0,0.146,3,0,0.15,0,0
 ekstraklasa,180283,Fredrik Ulvestad,1,0,1,0,0.076,0,0,0.0,0,0
@@ -8,7 +8,7 @@ ekstraklasa,189190,Marcin Kamiński,8,0,7,0,0.683,8,0,0.782,0,0
 ekstraklasa,196238,Damian Dąbrowski,8,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,197560,Arkadiusz Woźniak,1,0,0,0,0.0,1,0,0.038,0,0
 ekstraklasa,198099,Bartosz Bereszyński,8,1,3,1,0.065,7,1,0.2,1,0
-ekstraklasa,200601,Mikael Ishak,24,5,4,1,0.574,5,1,0.598,1,0
+ekstraklasa,200601,Mikael Ishak,25,6,4,1,0.574,5,1,0.598,1,0
 ekstraklasa,201041,Łukasz Sekulski,18,2,7,0,0.606,7,1,1.227,0,0
 ekstraklasa,206695,Paweł Wszołek,9,2,2,0,0.233,5,1,0.719,0,0
 ekstraklasa,206793,Rafał Wolski,20,3,1,0,0.059,5,0,0.284,0,0
@@ -28,14 +28,14 @@ ekstraklasa,364212,Nono,7,0,0,0,0.0,1,0,0.033,0,0
 ekstraklasa,388532,Ivo Rodrigues,8,0,0,0,0.0,4,0,0.225,0,0
 ekstraklasa,406506,Linus Wahlqvist Egnell,3,1,2,0,0.106,3,1,0.65,1,0
 ekstraklasa,408104,Christos Donis,16,2,2,0,0.22,5,0,0.306,0,0
-ekstraklasa,412981,Radosław Murawski,14,1,0,0,0.0,5,0,0.113,0,0
-ekstraklasa,429871,Marcin Flis,10,1,5,0,0.27,7,1,0.549,0,0
+ekstraklasa,412981,Radosław Murawski,15,1,0,0,0.0,5,0,0.113,0,0
+ekstraklasa,429871,Marcin Flis,13,2,8,1,0.481,10,2,0.76,1,0
 ekstraklasa,429914,Kamil Dankowski,3,0,0,0,0.0,2,0,0.097,0,0
 ekstraklasa,429989,Borja Galán,15,1,6,1,0.381,7,1,0.42,0,0
 ekstraklasa,431948,Kellyn Acosta,7,1,0,0,0.0,4,0,0.245,0,0
 ekstraklasa,432828,Adam Zrelák,4,0,1,0,0.048,0,0,0.0,0,0
 ekstraklasa,433535,Bartosz Nowak,36,7,1,0,0.124,4,1,0.144,0,0
-ekstraklasa,433553,Patryk Kun,12,1,5,1,0.804,4,0,0.125,0,0
+ekstraklasa,433553,Patryk Kun,14,1,5,1,0.804,5,0,0.16,0,0
 ekstraklasa,433666,Alan Czerwiński,5,0,1,0,0.08,5,0,0.348,0,0
 ekstraklasa,433675,Bartosz Kapustka,21,2,0,0,0.0,3,0,0.087,0,0
 ekstraklasa,435669,Rony Lopes,34,3,1,0,0.616,7,2,0.274,2,0
@@ -53,7 +53,7 @@ ekstraklasa,485911,Mikkel Maigaard,32,0,0,0,0.0,8,0,0.183,0,0
 ekstraklasa,492494,Paweł Bochniewicz,1,0,1,0,0.133,1,0,0.133,0,0
 ekstraklasa,496045,Antonio Čolak,1,0,1,0,0.107,1,0,0.107,0,0
 ekstraklasa,502539,Mateusz Wdowiak,20,1,3,0,0.399,2,0,0.157,0,0
-ekstraklasa,502931,Filip Jagiełło,13,1,4,0,0.931,1,1,0.09,1,0
+ekstraklasa,502931,Filip Jagiełło,14,1,4,0,0.931,1,1,0.09,1,0
 ekstraklasa,505446,Mateusz Grzybek,4,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,521905,Efthimios Koulouris,39,2,12,0,1.463,7,0,0.627,0,0
 ekstraklasa,541565,Lukás Sadílek,2,1,0,0,0.0,1,1,0.099,0,0
@@ -63,7 +63,7 @@ ekstraklasa,555646,Mateusz Wieteska,4,2,4,2,0.71,4,2,0.71,1,0
 ekstraklasa,555651,Grzegorz Tomasiewicz,9,1,2,1,0.26,3,1,0.366,1,0
 ekstraklasa,558136,Karol Świderski,37,6,16,2,1.556,18,3,1.918,2,0
 ekstraklasa,558189,Patryk Dziczek,12,0,0,0,0.0,4,0,0.116,0,0
-ekstraklasa,560564,Taras Romanczuk,13,0,3,0,0.246,3,0,0.246,0,0
+ekstraklasa,560564,Taras Romanczuk,15,0,5,0,0.343,5,0,0.343,0,0
 ekstraklasa,573756,Jesús Imaz,49,6,7,0,0.649,5,0,0.365,0,0
 ekstraklasa,589134,Erik Jirka,9,0,0,0,0.0,6,0,0.137,0,0
 ekstraklasa,595952,Julius Ertlthaler,29,1,2,0,0.048,3,0,0.095,0,0
@@ -80,7 +80,7 @@ ekstraklasa,637755,Ondřej Lingr,7,1,1,0,0.05,1,0,0.05,0,0
 ekstraklasa,638080,Jorge Félix,1,0,0,0,0.0,1,0,0.034,0,0
 ekstraklasa,643670,Jean Carlos,13,0,2,0,0.118,3,0,0.217,0,0
 ekstraklasa,660153,Julian Lelieveld,1,0,0,0,0.0,0,0,0.0,0,0
-ekstraklasa,672803,Joel Pereira,2,0,0,0,0.0,0,0,0.0,0,0
+ekstraklasa,672803,Joel Pereira,3,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,684149,Jason Lokilo,11,0,1,0,0.2,3,0,0.096,0,0
 ekstraklasa,686332,Dawid Błanik,18,1,1,0,0.323,7,0,0.307,0,0
 ekstraklasa,690186,Roberto Alves,11,2,0,0,0.0,3,0,0.247,0,0
@@ -89,7 +89,7 @@ ekstraklasa,708012,Quentin Boisgard,24,2,3,0,0.715,2,0,0.133,0,0
 ekstraklasa,712814,Martin Remacle,29,0,1,0,0.038,6,0,0.216,0,0
 ekstraklasa,726498,Erick Otieno,6,1,0,0,0.0,2,0,0.05,0,0
 ekstraklasa,728478,Kamil Józwiak,11,0,0,0,0.0,2,0,0.039,0,0
-ekstraklasa,731338,Robert Gumny,6,1,2,1,0.335,4,1,0.423,1,0
+ekstraklasa,731338,Robert Gumny,8,1,3,1,0.523,6,1,0.656,1,0
 ekstraklasa,737375,Michal Sácek,1,0,0,0,0.0,1,0,0.038,0,0
 ekstraklasa,740948,Eman Marković,35,4,2,0,0.112,9,0,0.238,0,0
 ekstraklasa,742396,Sondre Liseth,17,1,4,0,0.367,2,1,0.329,1,0
@@ -117,7 +117,7 @@ ekstraklasa,822495,Tin Plavotić,7,1,3,0,0.232,3,1,0.398,1,0
 ekstraklasa,823122,Karol Fila,5,0,3,0,0.471,5,0,0.554,0,0
 ekstraklasa,831476,Jan Grzesik,33,5,10,1,0.741,12,2,0.849,2,0
 ekstraklasa,833506,Lamine Ba,4,0,1,0,0.045,2,0,0.155,0,0
-ekstraklasa,833697,Darko Churlinov,25,5,1,0,0.291,5,1,1.273,0,0
+ekstraklasa,833697,Darko Churlinov,29,5,1,0,0.291,5,1,1.273,0,0
 ekstraklasa,836685,Alexander Timossi Andersson,5,0,1,0,0.032,1,0,0.016,0,0
 ekstraklasa,841180,Martin Minchev,26,3,4,2,0.769,2,0,0.125,0,0
 ekstraklasa,843042,Andreas Katsantonis,18,7,4,0,0.274,6,0,0.554,0,0
@@ -135,7 +135,7 @@ ekstraklasa,864153,Yacine Bourhane,9,1,1,0,0.089,3,0,0.509,0,0
 ekstraklasa,866510,James Igbekeme,8,0,0,0,0.0,1,0,0.024,0,0
 ekstraklasa,872440,Ilya Shkurin,48,9,19,3,2.264,9,1,1.237,1,0
 ekstraklasa,872748,Konstantinos Soteriou,3,0,2,0,0.031,3,0,0.16,0,0
-ekstraklasa,881626,Luis Palma,31,3,0,0,0.0,6,0,0.523,0,0
+ekstraklasa,881626,Luis Palma,35,3,1,0,0.101,7,0,0.579,0,0
 ekstraklasa,882631,Paulinho Bóia,3,0,0,0,0.0,1,0,0.1,0,0
 ekstraklasa,887680,Allahyar Sayyadmanesh,18,5,5,1,0.263,4,0,0.303,0,0
 ekstraklasa,899291,Roberto Massimo,2,0,2,0,0.067,2,0,0.067,0,0
@@ -168,7 +168,7 @@ ekstraklasa,962302,Steve Kingue,6,1,6,1,0.487,6,1,0.487,0,0
 ekstraklasa,964516,Damian Michalski,7,1,6,0,0.68,6,0,0.68,0,0
 ekstraklasa,973706,Marin Karamarko,2,0,1,0,0.035,2,0,0.083,0,0
 ekstraklasa,974202,Piotr Samiec-Talar,29,4,3,0,0.123,4,0,0.184,0,0
-ekstraklasa,980264,Rodrigo Conceição,6,0,0,0,0.0,1,0,0.008,0,0
+ekstraklasa,980264,Rodrigo Conceição,8,0,1,0,0.046,1,0,0.008,0,0
 ekstraklasa,982272,Sidnei Tavares,7,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,988801,Przemysław Banaszak,22,5,5,1,0.741,2,1,0.109,1,0
 ekstraklasa,989449,Juande Rivas,9,2,6,1,0.556,8,2,0.584,2,0
@@ -205,17 +205,17 @@ ekstraklasa,1110703,Bartosz Białek,8,1,4,1,0.301,2,1,0.189,1,0
 ekstraklasa,1111074,Levente Szabó,10,2,1,0,0.059,2,1,0.254,0,0
 ekstraklasa,1116699,Dominik Piła,15,5,2,1,0.653,5,2,0.962,1,0
 ekstraklasa,1116781,Ariel Mosór,17,0,12,0,0.505,15,0,0.574,0,0
-ekstraklasa,1117005,Jan Biegański,11,1,0,0,0.0,2,0,0.136,0,0
+ekstraklasa,1117005,Jan Biegański,12,1,0,0,0.0,2,0,0.136,0,0
 ekstraklasa,1117093,Rafał Adamski,32,4,15,2,2.45,6,0,0.96,0,0
 ekstraklasa,1118479,Víctor Meseguer,2,0,1,0,0.066,2,0,0.133,0,0
 ekstraklasa,1121295,Kacper Urbański,33,6,2,0,0.373,4,0,0.199,0,0
 ekstraklasa,1130070,Ajdin Hasić,52,7,1,0,0.111,14,2,1.78,0,0
 ekstraklasa,1131220,Janïs Antiste,7,1,3,0,0.378,2,0,0.319,0,0
 ekstraklasa,1132117,Kacper Chodyna,9,1,0,0,0.0,2,1,0.209,0,0
-ekstraklasa,1132121,Bartłomiej Wdowik,6,0,0,0,0.0,1,0,0.093,0,0
+ekstraklasa,1132121,Bartłomiej Wdowik,8,0,0,0,0.0,2,0,0.156,0,0
 ekstraklasa,1132814,Steve Kapuadi,11,3,7,2,1.369,10,3,2.07,3,0
 ekstraklasa,1133793,Marko Božić,47,3,2,0,0.692,6,0,0.877,0,0
-ekstraklasa,1134825,Patrik Wålemark,42,7,5,1,1.089,7,2,0.354,1,0
+ekstraklasa,1134825,Patrik Wålemark,43,7,5,1,1.089,7,2,0.354,1,0
 ekstraklasa,1137726,Lasse Nordås,24,4,8,2,1.513,6,1,1.929,1,0
 ekstraklasa,1138434,Kryspin Szcześniak,2,0,2,0,0.24,2,0,0.24,0,0
 ekstraklasa,1139809,Ben Lederman,7,0,0,0,0.0,0,0,0.0,0,0
@@ -224,18 +224,18 @@ ekstraklasa,1157440,Kacper Duda,3,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1160062,Christopher Cheng,4,0,0,0,0.0,2,0,0.054,0,0
 ekstraklasa,1160496,Michael Ameyaw,17,0,2,0,0.072,1,0,0.048,0,0
 ekstraklasa,1161614,Apostolos Konstantopoulos,7,0,4,0,0.328,4,0,0.328,0,0
-ekstraklasa,1161870,Anders Klynge,10,0,2,0,0.066,2,0,0.105,0,0
+ekstraklasa,1161870,Anders Klynge,11,0,2,0,0.066,3,0,0.161,0,0
 ekstraklasa,1163207,Maksym Khlan,53,2,1,0,0.049,12,1,0.58,0,1
 ekstraklasa,1165147,Jakub Sypek,18,1,2,0,0.11,3,0,0.147,0,0
 ekstraklasa,1165261,Leandro Sanca,51,5,2,0,0.448,7,0,0.576,0,0
 ekstraklasa,1166967,Aleks Ławniczak,24,2,15,1,1.689,18,2,2.463,0,0
 ekstraklasa,1167610,Sayfallah Ltaief,13,0,0,0,0.0,2,0,0.063,0,0
-ekstraklasa,1168319,Žan Rogelj,13,1,0,0,0.0,1,0,0.024,0,0
+ekstraklasa,1168319,Žan Rogelj,14,1,0,0,0.0,1,0,0.024,0,0
 ekstraklasa,1169071,Kamil Lukoszek,15,1,0,0,0.0,4,0,0.182,0,0
 ekstraklasa,1169336,Jorge Jiménez,5,0,0,0,0.0,1,0,0.048,0,0
 ekstraklasa,1169337,Ricardo Visus,6,0,1,0,0.234,6,0,0.475,0,0
 ekstraklasa,1177725,Mariusz Fornalczyk,23,2,2,1,0.427,4,0,0.073,0,0
-ekstraklasa,1177738,Kajetan Szmyt,29,2,2,0,0.14,3,0,0.103,0,0
+ekstraklasa,1177738,Kajetan Szmyt,30,2,2,0,0.14,3,0,0.103,0,0
 ekstraklasa,1178266,Bogdan Racovițan,7,2,5,1,0.419,2,0,0.125,0,0
 ekstraklasa,1179319,Marko Bulat,7,1,2,1,0.266,1,0,0.02,0,0
 ekstraklasa,1179340,Morgan Faßbender,26,3,4,0,0.277,9,2,0.638,1,0
@@ -244,11 +244,11 @@ ekstraklasa,1184745,Zeidane Inoussa,4,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1185208,Marko Dijaković,7,1,3,0,0.107,4,0,0.19,0,0
 ekstraklasa,1185305,Michal Sevcík,26,4,0,0,0.0,4,0,0.16,0,0
 ekstraklasa,1186011,Jurica Pršir,12,1,1,0,0.083,2,0,0.098,0,0
-ekstraklasa,1186446,Nik Prelec,27,5,5,0,0.483,9,0,1.291,0,0
-ekstraklasa,1187264,Deni Jurić,6,1,3,0,0.149,3,1,0.429,0,0
+ekstraklasa,1186446,Nik Prelec,28,5,5,0,0.483,9,0,1.291,0,0
+ekstraklasa,1187264,Deni Jurić,10,1,3,0,0.149,3,1,0.429,0,0
 ekstraklasa,1188767,Léo Borges,4,1,0,0,0.0,2,0,0.027,0,0
 ekstraklasa,1198355,Bogdan Vyunnyk,6,1,2,1,0.791,1,1,0.538,0,0
-ekstraklasa,1200629,Alessandro Pio Riccio,5,1,1,1,0.149,2,1,0.203,0,0
+ekstraklasa,1200629,Alessandro Pio Riccio,6,1,1,1,0.149,3,1,0.313,0,0
 ekstraklasa,1203605,Miki Villar,4,1,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1206189,Ronaldo Lumungo,30,2,4,0,0.319,5,0,0.162,0,0
 ekstraklasa,1209419,Marc Llinares,6,0,0,0,0.0,2,0,0.074,0,0
@@ -264,7 +264,7 @@ ekstraklasa,1230430,Fernand Goure,9,0,5,0,0.423,4,0,0.387,0,0
 ekstraklasa,1230642,Filip Koperski,8,2,5,1,0.68,8,2,1.421,1,0
 ekstraklasa,1233935,Makan Aïko,20,2,0,0,0.0,2,0,0.093,0,0
 ekstraklasa,1243568,Brahim Traoré,7,0,3,0,0.336,7,0,1.323,0,0
-ekstraklasa,1251670,Saïd Hamulić,26,2,7,0,0.376,9,0,0.906,0,0
+ekstraklasa,1251670,Saïd Hamulić,27,2,7,0,0.376,9,0,0.906,0,0
 ekstraklasa,1251671,Camilo Mena,23,6,0,0,0.0,6,2,0.22,2,0
 ekstraklasa,1252246,Stipe Biuk,19,0,0,0,0.0,3,0,0.091,0,0
 ekstraklasa,1257872,Mohamed Berte,14,2,3,1,0.299,2,0,0.444,0,0
@@ -283,7 +283,7 @@ ekstraklasa,1299637,Kacper Karasek,2,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1299888,Lukas Willen,3,0,1,0,0.217,1,0,0.217,0,0
 ekstraklasa,1304445,Cezary Polak,1,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1307326,Yannick Agnero,34,5,8,0,1.561,6,0,1.139,0,0
-ekstraklasa,1329535,Dimitrios Keramitsis,12,1,10,0,1.041,10,0,1.041,0,0
+ekstraklasa,1329535,Dimitrios Keramitsis,13,1,11,0,1.066,11,0,1.066,0,0
 ekstraklasa,1338988,Eniss Shabani,5,1,2,1,0.139,0,0,0.0,0,0
 ekstraklasa,1355007,Mateusz Kowalczyk,8,1,0,0,0.0,2,0,0.048,0,0
 ekstraklasa,1358601,Luka Marjanac,9,1,0,0,0.0,2,0,0.072,0,0
@@ -291,7 +291,7 @@ ekstraklasa,1359458,Roman Yakuba,7,0,3,0,0.108,7,0,0.582,0,0
 ekstraklasa,1366619,Dawid Drachal,1,0,0,0,0.0,1,0,0.044,0,0
 ekstraklasa,1367046,Ivan Lima,32,0,4,0,1.131,6,0,0.285,0,0
 ekstraklasa,1375810,Terry Yegbe,4,0,0,0,0.0,0,0,0.0,0,0
-ekstraklasa,1381686,Samuel Akere,19,3,1,0,0.113,4,0,0.171,0,0
+ekstraklasa,1381686,Samuel Akere,21,3,2,0,0.334,4,0,0.171,0,0
 ekstraklasa,1382377,Marko Perović,1,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1383387,Filip Kocaba,10,1,1,1,0.385,4,1,0.823,1,0
 ekstraklasa,1383973,Duje Dujmović,7,1,5,0,0.468,7,1,0.662,0,0
@@ -307,7 +307,7 @@ ekstraklasa,1435842,Samuel Ntamack,27,2,5,0,0.723,3,0,0.542,0,0
 ekstraklasa,1436164,Kacper Śmiglewski,2,0,1,0,0.139,1,0,0.139,0,0
 ekstraklasa,1437855,Michał Gurgul,12,1,1,1,0.125,4,0,0.09,0,0
 ekstraklasa,1438357,Jakub Kolan,12,1,0,0,0.0,4,1,0.086,1,0
-ekstraklasa,1439702,Filip Čuić,9,0,2,0,0.208,1,0,0.134,0,0
+ekstraklasa,1439702,Filip Čuić,12,0,4,0,0.475,2,0,0.178,0,0
 ekstraklasa,1442493,Michał Rosiak,6,0,0,0,0.0,2,0,0.091,0,0
 ekstraklasa,1447055,Filip Luberecki,7,0,0,0,0.0,2,0,0.073,0,0
 ekstraklasa,1448017,Ieltsin Camões,6,1,2,0,0.338,2,0,0.33,0,0
@@ -317,7 +317,7 @@ ekstraklasa,1485174,Jakub Krzyżanowski,21,1,2,1,0.254,2,0,0.059,0,0
 ekstraklasa,1504741,Isak Brusberg,8,0,1,0,0.051,2,0,0.406,0,0
 ekstraklasa,1515034,Igor Orlikowski,4,0,1,0,0.07,4,0,0.182,0,0
 ekstraklasa,1517545,Szymon Łyczko,2,0,0,0,0.0,0,0,0.0,0,0
-ekstraklasa,1520923,Afonso Silva,5,0,3,0,0.122,3,0,0.122,0,0
+ekstraklasa,1520923,Afonso Silva,8,0,4,0,0.339,6,0,0.504,0,0
 ekstraklasa,1521477,Bogdan Mirčetić,2,1,0,0,0.0,1,0,0.031,0,0
 ekstraklasa,1557028,Kahveh Zahiroleslam,13,0,5,0,0.437,3,0,0.203,0,0
 ekstraklasa,1562396,Yvan Ikia Dimi,14,1,1,0,0.047,3,1,0.146,1,0
@@ -327,11 +327,12 @@ ekstraklasa,1577839,Elton Fikaj,3,0,0,0,0.0,1,0,0.037,0,0
 ekstraklasa,1579492,Tobiasz Mras,4,0,0,0,0.0,1,0,0.071,0,0
 ekstraklasa,1580955,Marcel Reguła,45,5,7,1,0.947,11,1,0.794,0,0
 ekstraklasa,1584565,Robert Deziel Jr.,6,1,2,0,0.219,5,1,0.499,0,0
+ekstraklasa,1596043,Patryk Paryzek,2,0,1,0,0.401,1,0,0.401,0,0
 ekstraklasa,1604812,Henrique Arreiol,4,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1613249,Szymon Bartlewicz,1,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1621121,Marcel Krajewski,8,0,1,0,0.037,1,0,0.241,0,0
 ekstraklasa,1624099,Wojciech Urbański,12,0,1,0,0.124,5,0,0.287,0,0
-ekstraklasa,1624587,Jeremy Agbonifo,13,0,0,0,0.0,1,0,0.052,0,0
+ekstraklasa,1624587,Jeremy Agbonifo,14,0,0,0,0.0,1,0,0.052,0,0
 ekstraklasa,1630298,Guilherme Montóia,7,1,0,0,0.0,3,0,0.056,0,0
 ekstraklasa,1636001,Beno Selan,3,0,1,0,0.052,2,0,0.416,0,0
 ekstraklasa,1639792,Hubert Zwoźny,2,0,0,0,0.0,0,0,0.0,0,0
@@ -341,10 +342,10 @@ ekstraklasa,1644086,Mateusz Szczepaniak,9,0,0,0,0.0,1,0,0.048,0,0
 ekstraklasa,1660227,Jakub Żewłakow,10,2,1,0,0.187,4,1,1.01,1,0
 ekstraklasa,1660450,Mateusz Dziewiatowski,6,0,0,0,0.0,1,0,0.043,0,0
 ekstraklasa,1662949,Christopher Simon,36,3,7,1,0.734,8,2,0.945,2,0
-ekstraklasa,1667987,Maciej Wojciechowski,17,1,1,0,0.109,6,0,0.315,0,0
+ekstraklasa,1667987,Maciej Wojciechowski,19,1,1,0,0.109,6,0,0.315,0,0
 ekstraklasa,1668215,Dimitris Rallis,4,0,1,0,0.026,1,0,0.282,0,0
 ekstraklasa,1668321,Stjepan Davidović,2,0,1,0,0.039,0,0,0.0,0,0
-ekstraklasa,1673762,Ousmane Sow,15,4,4,1,0.89,3,1,0.421,1,0
+ekstraklasa,1673762,Ousmane Sow,16,5,4,1,0.89,3,1,0.421,1,0
 ekstraklasa,1677195,Levis Pitan,2,0,0,0,0.0,1,0,0.08,0,0
 ekstraklasa,1677257,Manu,1,0,1,0,0.123,0,0,0.0,0,0
 ekstraklasa,1681526,Eryk Kozłowski,10,0,0,0,0.0,0,0,0.0,0,0
@@ -367,9 +368,9 @@ ekstraklasa,1806512,Kamil Jakóbczyk,2,0,1,0,0.032,0,0,0.0,0,0
 ekstraklasa,1830746,Isaiah Eichie,1,0,0,0,0.0,1,0,0.023,0,0
 ekstraklasa,1837923,Erik Mikanovich,1,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1842111,Jakub Kokosiński,1,1,0,0,0.0,0,0,0.0,0,0
-ekstraklasa,1899615,Zachary Zalewski,5,0,0,0,0.0,0,0,0.0,0,0
+ekstraklasa,1899615,Zachary Zalewski,6,0,0,0,0.0,0,0,0.0,0,0
 ekstraklasa,1900250,Oliwier Maziarz,1,1,0,0,0.0,0,0,0.0,0,0
-ekstraklasa,1901066,Jacek Czapliński,3,0,0,0,0.0,0,0,0.0,0,0
+ekstraklasa,1901066,Jacek Czapliński,5,0,0,0,0.0,1,0,0.037,0,0
 ekstraklasa,1903731,Wojciech Szymczak,2,0,2,0,0.179,1,0,0.025,0,0
-ekstraklasa,2092404,Karol Delikat,6,2,1,1,0.256,1,0,0.16,0,0
+ekstraklasa,2092404,Karol Delikat,8,2,1,1,0.256,2,0,0.256,0,0
 ekstraklasa,2155810,Franciszek Stępniewski,1,0,0,0,0.0,0,0,0.0,0,0
